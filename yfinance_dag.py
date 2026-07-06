@@ -3,7 +3,7 @@ from airflow import DAG
 from airflow.operators.python import PythonOperator
 from airflow.utils import timezone
 
-from YFinance_airflow_dag.yfinance_etl import run_crypto_etl
+from yfinance_etl import run_crypto_etl
 
 default_args = {
     "owner": "airflow",
